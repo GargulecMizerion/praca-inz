@@ -1,0 +1,1 @@
+export const dataTypes = ["integer", "double", "string", "boolean"];
